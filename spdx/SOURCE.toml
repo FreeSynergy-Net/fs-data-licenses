@@ -1,0 +1,7 @@
+# Where the files in this folder come from. They are copied UNCHANGED from the upstream data repository (rule: follow upstream, never edit).
+upstream = "https://github.com/spdx/license-list-data"
+path = "json"
+tag = "v3.29.0"
+commit = "31ba1a50e5397e00a304dbadc76531740e89ee48"
+license-list-version = "3.29.0"
+release-date = "2026-09-16"
